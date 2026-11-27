@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Returning to Ubuntu Aid…</title>
+    <script>
+      (function () {
+        var base = '/ubuntu-aid/';
+        var target = window.location.pathname + window.location.search + window.location.hash;
+        if (target.indexOf(base) === 0) {
+          sessionStorage.setItem('ubuntu-aid-spa-redirect', target);
+          window.location.replace(base);
+        } else {
+          window.location.replace(base);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Returning to Ubuntu Aid…</p>
+  </body>
+</html>

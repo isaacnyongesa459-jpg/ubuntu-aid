@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Ubuntu Aid",
+  "short_name": "Ubuntu Aid",
+  "description": "Humanity Begins When We Care for One Another.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F7F4",
+  "theme_color": "#123F32",
+  "icons": [
+    {
+      "src": "./ubuntu-aid-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./ubuntu-aid-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./ubuntu-aid-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

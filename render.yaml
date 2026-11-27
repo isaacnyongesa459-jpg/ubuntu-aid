@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ubuntu-aid-api
+    runtime: docker
+    plan: free
+    dockerContext: ./backend
+    dockerfilePath: ./backend/Dockerfile
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://isaacnyongesa459-jpg.github.io
+      - key: ENVIRONMENT
+        value: production
